@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project planning docs (kept locally, not in the repo)
+*.docx
+
+# Model training artifacts
+model.ipynb.bak
