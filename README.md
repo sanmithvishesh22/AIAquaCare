@@ -145,6 +145,14 @@ Units follow the source dataset (mg/L, ppb, and count-based indicators as provid
 
 ---
 
+## 🚀 Live Demo
+
+**🎉 AquaGuard Live on Streamlit Cloud**: https://sanmithvishesh22-aiaquacare.streamlit.app/
+
+You can try the app directly in your browser without any local setup!
+
+---
+
 ## 👥 About
 
 **Developer**: Sanmith Vishesh  
