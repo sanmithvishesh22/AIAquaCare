@@ -145,6 +145,22 @@ Units follow the source dataset (mg/L, ppb, and count-based indicators as provid
 
 ---
 
+## 👥 About
+
+**Developer**: Sanmith Vishesh  
+**Date**: December 2026  
+**Purpose**: Educational project demonstrating ML-powered water quality assessment
+
+This project was developed as a capstone demonstration of predictive modeling for environmental health data. It combines:
+
+- **Machine Learning**: A tuned Random Forest classifier trained on real water quality measurements
+- **Data Science**: SMOTE balancing, feature scaling, and hyperparameter optimization
+- **Interactive UI**: A Streamlit dashboard that makes ML predictions accessible to non-technical users
+
+The model was trained on water quality data from India's National Water Quality Monitoring Programme and designed to help assess drinking water safety in resource-constrained settings.
+
+---
+
 ## 📸 App Screenshots
 
 | Landing Page | Prediction Result |
