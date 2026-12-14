@@ -147,9 +147,9 @@ Units follow the source dataset (mg/L, ppb, and count-based indicators as provid
 
 ## 🚀 Live Demo
 
-**🎉 AquaGuard Live on Streamlit Cloud**: https://sanmithvishesh22-aiaquacare.streamlit.app/
+**🎉 AquaGuard Live on Streamlit Cloud**: https://share.streamlit.io/sanmithvishesh22/AIAquaCare/main/app.py
 
-You can try the app directly in your browser without any local setup!
+You can try the app directly in your browser without any local setup! Simply click the link above to access the interactive water quality predictor.
 
 ---
 
