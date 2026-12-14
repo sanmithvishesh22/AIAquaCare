@@ -29,9 +29,6 @@
 
 ## 🖥️ Demo
 
-<!-- To add a screenshot: save it as docs/screenshot.png and uncomment the line below -->
-<!-- <img src="docs/screenshot.png" alt="AquaGuard dashboard" width="800"/> -->
-
 1. Pick the parameters you want to modify.
 2. Enter your measured values.
 3. Click **🔍 Predict Water Quality** to see the safety score and breakdown.
@@ -69,8 +66,6 @@
 - **ROC-AUC: 0.975**
 - **Top feature importances:** aluminium, cadmium, silver, uranium, perchlorate, arsenic
 
-> ⚠️ The shipped model files were trained on the original dataset (`waterQuality1.csv`), which is **not bundled** in this repo. See [Retraining](#-retraining-the-model) if you need to retrain.
-
 ---
 
 ## 🗂️ Project Structure
@@ -84,7 +79,11 @@ AIAquaCare/
 ├── feature_names.pkl       # Ordered list of the 20 input features
 ├── safe_template.pkl       # Baseline "safe" sample used for unmodified parameters
 ├── feature_means.pkl       # Feature means (analysis artifact)
-├── requirements.txt
+├── requirements.txt        # Python dependencies (pinned for reproducibility)
+├── screenshots/            # App output screenshots
+│   ├── 01-initial-page.png     # Landing page with parameter selector
+│   ├── 02-prediction-result.png # Prediction gauge and results
+│   └── 03-full-app.png         # Full app view
 └── README.md
 ```
 
@@ -100,8 +99,7 @@ git clone https://github.com/sanmithvishesh22/AIAquaCare.git
 cd AIAquaCare
 
 # 2. Create & activate a virtual environment
-python3 -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
+python3 -m venv .venv && source .venv/bin/activate
 
 # 3. Install dependencies
 pip install -r requirements.txt
@@ -144,6 +142,14 @@ Units follow the source dataset (mg/L, ppb, and count-based indicators as provid
 - [imbalanced-learn](https://imbalanced-learn.org) — SMOTE
 - [Plotly](https://plotly.com) — safety gauge
 - [Pandas](https://pandas.pydata.org) / [NumPy](https://numpy.org) — data handling
+
+---
+
+## 📸 App Screenshots
+
+| Landing Page | Prediction Result |
+|:---:|:---:|
+| ![Initial](screenshots/01-initial-page.png) | ![Result](screenshots/02-prediction-result.png) |
 
 ---
 

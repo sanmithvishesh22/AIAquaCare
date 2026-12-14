@@ -16,3 +16,9 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Project planning docs (kept locally, not in the repo)
+*.docx
+
+# Model training artifacts
+model.ipynb.bak
