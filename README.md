@@ -173,7 +173,7 @@ The model was trained on water quality data from India's National Water Quality 
 
 | Landing Page | Prediction Result |
 |:---:|:---:|
-| ![Initial](screenshots/01-initial-page.png) | ![Result](screenshots/result.png) |
+| ![Initial](screenshots/landing.png) | ![Result](screenshots/result.png) |
 
 ---
 
